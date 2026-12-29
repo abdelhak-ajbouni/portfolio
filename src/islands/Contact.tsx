@@ -46,8 +46,8 @@ export default function Contact({ }: Props) {
     <div className="container pt-2 pb-4 md:pt-6 md:pb-8">
       <div id="contact">
         <h2 className="text-xl md:text-3xl lg:text-5xl font-bold inline-block mb-2 text-purple-300">Get In Touch</h2>
-        <p className="text-sm md:text-base lg:text-xl text-gray-300">Have an app idea, a project in mind, or just want to say hi?</p>
-        <p className="text-sm md:text-base lg:text-xl text-gray-300 mb-4">Drop me a message — I’d love to hear what you’re working on.</p>
+        <p className="text-sm md:text-base lg:text-xl text-gray-300">Open to senior frontend and full-stack TypeScript opportunities in Luxembourg or remotely.</p>
+        <p className="text-sm md:text-base lg:text-xl text-gray-300 mb-4">If you’d like to discuss an opportunity, my products, or just say hi, feel free to reach out.</p>
         <div className='lg:flex'>
           <form className='lg:w-2/3' ref={contactForm} onSubmit={handleSubmit((data, e) => sendEmail(e))}>
             <div className="grid grid-cols-1 md:grid-cols-2 md:gap-4">
